@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Quiz Game</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Start Screen -->
+        <div id="start-screen" class="screen">
+            <h1>Knowledge Quiz</h1>
+            <p>Test your knowledge with multiple types of questions!</p>
+            <button id="start-btn" class="btn primary-btn">Start Quiz</button>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div id="quiz-screen" class="screen hidden">
+            <div class="header">
+                <span id="question-progress">Question 1 / 5</span>
+                <span id="score-display">Score: 0</span>
+            </div>
+            
+            <div class="question-container">
+                <h2 id="question-text">Question missing?</h2>
+                <p id="instruction-text" class="instruction"></p>
+                <div id="options-container" class="options-container">
+                    <!-- Options injected via JS -->
+                </div>
+            </div>
+
+            <div class="footer">
+                <button id="next-btn" class="btn primary-btn">Submit & Next</button>
+            </div>
+        </div>
+
+        <!-- Result Screen -->
+        <div id="result-screen" class="screen hidden">
+            <h1>Quiz Completed!</h1>
+            <p>Your final score is:</p>
+            <div id="final-score" class="score-circle">0 / 0</div>
+            <div id="feedback-message" class="feedback"></div>
+            <button id="restart-btn" class="btn primary-btn">Play Again</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
